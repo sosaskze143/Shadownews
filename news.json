@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "title": "إطلاق التحديث الجديد للتطبيق",
+    "image_url": "https://images.pexels.com/photos/395196/pexels-photo-395196.jpeg",
+    "details": "هذا النص يحتوي على تفاصيل الخبر بالكامل. يمكنك كتابة عدة أسطر هنا لتشرح للمستخدم كل شيء عن الخبر الجديد.",
+    "attachments": [
+      "https://www.google.com",
+      "https://vimeo.com"
+    ]
+  },
+  {
+    "id": 2,
+    "title": "خبر عاجل: ميزة جديدة قادمة",
+    "image_url": "https://images.pexels.com/photos/159652/table-food-beverages-coffee-159652.jpeg",
+    "details": "هنا تفاصيل الخبر الثاني، مع دعم لروابط المرفقات المتعددة بالأسفل.",
+    "attachments": [
+      "https://apple.com"
+    ]
+  }
+]
